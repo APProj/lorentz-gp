@@ -12,6 +12,8 @@ Works in a current desktop or phone browser. Drive with WASD or the arrow keys, 
 2. Press **Copy link** and send it, or tell friends the code. They press **Join**.
 3. Press **Start race**. Keep your tab open and in front: your browser runs the game.
 
+Everyone races on the host's settings: track, speed of light, relativity on or off, and Measured or Seen. These show on screen before the start. Each person gets a random car color, and no two are the same.
+
 Up to 8 people can race. By default the winner is whoever aged least, which is not always whoever crosses the line first.
 
 ## How the online part works
